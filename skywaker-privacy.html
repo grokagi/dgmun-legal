@@ -47,6 +47,7 @@
 
   <h3>Clips made with Grok Imagine (from a picture or a video)</h3>
   <p>The picture-to-clip maker sends your picture, or stills from your video, to xAI. Its vision model suggests how the clip could move, and Grok Imagine makes the moving video from your picture and the words you chose. Our server turns that video into frames, which pass through a private storage area on Cloudflare R2 (cleared within a day) to RunPod's GPUs for the point cloud. Nothing in it recognises faces or identifies anyone.</p>
+  <p>If you make the moving video in a tool of your own and bring it back, Sky Waker sends that tool nothing. The video you bring back is checked like one made here (stills from it go to xAI's vision model) and is kept the same way.</p>
   <p>Your picture or video and what the maker made from it stay in your private folder for 14 days, so you can rebuild the clip, then they are deleted (sooner once you have started six newer clips). The job's record (its name, the words you chose, its dates and a preview sheet of its frames) stays in your folder until you delete your account, and Download my data includes it. xAI handles what it receives under its own API terms.</p>
 
   <h3>Songs</h3>
@@ -110,6 +111,7 @@
     <li><strong>Stripe</strong>: takes the payment when you buy a clip pack, and sends your receipt. Your card details and email go to Stripe, never to us; we keep only the order number, the pack, its price and when you bought it.</li>
     <li><strong>Fly.io</strong>: runs the Sky Waker server and stores your folder, and runs the Discord help bot and its copy of posts, in the United States.</li>
     <li><strong>Cloudflare</strong>: stores clips, your songs and your Tunnels' points (R2), the short-lived transfer area for Grok Imagine clips' frames, our nightly backup copies and the status page.</li>
+    <li><strong>Backblaze</strong>: keeps a second, encrypted copy of what we store on Cloudflare (your clips, your songs and your Tunnels' points, what you shared, and our nightly backup copies), in the United States, so that losing one storage company never loses your work.</li>
     <li><strong>RunPod</strong>: runs the GPUs that make clips from your frames, and keeps each job's details for a short time.</li>
     <li><strong>GitHub</strong>: the private transfer area for large frame sets, and these legal pages.</li>
     <li><strong>Instagram</strong>: only if you press <em>Show the latest posts</em> in the lobby.</li>
@@ -127,6 +129,7 @@
     <li><strong>Videos and frames you upload:</strong> deleted when the clip is made; anything an interrupted job left behind, within a day.</li>
     <li><strong>Pictures and videos you give the Grok Imagine maker:</strong> 14 days, or sooner once you have started six newer clips. The job's record stays with your account.</li>
     <li><strong>Nightly backup copies:</strong> 30 days.</li>
+    <li><strong>The second copy at Backblaze:</strong> a file you delete leaves it within 21 days, and a nightly backup copy leaves it when it is 30 days old.</li>
     <li><strong>Anonymous reports:</strong> 30 days.</li>
     <li><strong>Agent keys:</strong> until you turn one off; each runs out 30 days after your last visit, they all stop the next time you sign in after your membership ends, and they are deleted with your account.</li>
     <li><strong>Your TouchDesigner address:</strong> we keep its number until you press <em>New address</em> or delete your account, or the next time you sign in after your membership ends, and leave it out of the nightly backup copies. Each address you copy works for 400 days.</li>
